@@ -7,7 +7,8 @@ window.SITE = {
     { label: "Email", href: "mailto:fi.fagbola@gmail.com", primary: true },
     { label: "Google Scholar", href: "https://scholar.google.com/citations?user=zjyUijgAAAAJ&hl=en" },
     { label: "ORCID", href: "https://orcid.org/0000-0003-1250-1382" },
-    { label: "GitHub", href: "https://github.com/funmilola09" }
+    { label: "GitHub", href: "https://github.com/funmilola09" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/dr-funmilola-fagbola-462481172/" }
     // Add { label: "CV (PDF)", href: "cv.pdf" } once you place the file next to index.html
   ],
 
