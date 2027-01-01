@@ -1,0 +1,31 @@
+# Copy this file into funmilola09/funmilola09.github.io at the same path.
+# It pulls the latest site from tmfagbola/fif daily, or when you click
+# Actions -> "Update site from fif" -> Run workflow.
+name: Update site from fif
+on:
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mirror:
+    if: github.repository == 'funmilola09/funmilola09.github.io'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download latest site
+        run: |
+          curl -sSL https://codeload.github.com/tmfagbola/fif/tar.gz/refs/heads/main -o site.tgz
+          mkdir src && tar -xzf site.tgz -C src --strip-components=1 && rm site.tgz
+          rsync -a --delete --exclude .git --exclude .github --exclude src src/ ./
+          rm -rf src
+      - name: Commit changes
+        run: |
+          git add -A
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update site from tmfagbola/fif"
+            git push
+          fi

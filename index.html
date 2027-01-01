@@ -3,14 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Funmilola I. Fagbola — AI, Cybersecurity and Digital Forensics</title>
-  <meta name="description" content="Funmilola Ikeolu Fagbola, PhD, FHEA. Lecturer in digital technologies. Research on AI security, digital forensics and IoT security.">
+  <title>Dr Funmilola I. Fagbola — AI Security, Cybersecurity and Digital Forensics</title>
+  <meta name="description" content="Dr Funmilola Ikeolu Fagbola, PhD, FHEA. Lecturer in digital technologies. Research on AI security, digital forensics, intrusion detection and IoT security.">
+  <meta property="og:title" content="Dr Funmilola I. Fagbola">
+  <meta property="og:description" content="AI security, cybersecurity and digital forensics. Lecturer, researcher and writer.">
+  <meta property="og:image" content="images/profile.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EFF%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>
-    // Apply saved theme before paint to avoid a flash
     (function () {
       var t = localStorage.getItem("theme");
       if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
@@ -19,155 +22,263 @@
   </script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap nav-inner">
-      <a href="#top" class="brand">F. I. Fagbola</a>
-      <nav aria-label="Primary">
-        <a href="#about">About</a>
+      <a href="#home" class="brand">
+        <span class="brand-mark" aria-hidden="true">FF</span>
+        <span class="brand-text">Funmilola Fagbola<small>PhD · FHEA</small></span>
+      </a>
+      <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav id="site-nav" aria-label="Primary">
+        <a href="#home">Home</a>
         <a href="#research">Research</a>
         <a href="#teaching">Teaching</a>
         <a href="#experience">Experience</a>
         <a href="#publications">Publications</a>
         <a href="#writing">Writing</a>
-        <a href="#honours">Honours</a>
+        <a href="#recognition">Recognition</a>
         <a href="#outreach">Outreach</a>
-        <a href="#contact">Contact</a>
+        <a href="#contact" class="nav-cta">Contact</a>
       </nav>
-      <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">◐</button>
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">
+        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
     </div>
   </header>
 
-  <main id="top">
-    <section id="about" class="hero wrap">
-      <div class="hero-grid">
-        <div>
-          <p class="eyebrow">Kingston upon Hull, United Kingdom · 01 — About</p>
-          <h1>Security for AI systems, and AI for security.</h1>
-          <p class="lead">
-            I am a lecturer in digital technologies at Global Banking School and a Fellow of the
-            Higher Education Academy (FHEA). I hold a Ph.D. in Computer Science from the University
-            of Pretoria, where I developed a forensic readiness model for networks with shadow IoT
-            devices. My work connects machine learning with cybersecurity, digital forensics and
-            the security of connected systems.
-          </p>
-          <ul class="tags">
-            <li>AI security</li><li>Digital forensics</li><li>Intrusion detection</li><li>IoT security</li>
-          </ul>
-          <div class="links" id="hero-links"></div>
+  <main id="main">
+    <!-- HOME -->
+    <section id="home" class="page">
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-text">
+            <p class="kicker">Lecturer · Researcher · Writer</p>
+            <h1>Dr Funmilola Ikeolu Fagbola</h1>
+            <p class="tagline">Security for AI systems, and AI for security.</p>
+            <p class="lead">
+              I am a lecturer in digital technologies at Global Banking School in the United Kingdom
+              and a Fellow of the Higher Education Academy. My Ph.D. at the University of Pretoria
+              produced a forensic readiness model for networks with shadow IoT devices. Today I work
+              where machine learning meets cybersecurity, digital forensics and the security of LLM
+              applications.
+            </p>
+            <div class="links" id="hero-links"></div>
+          </div>
+          <figure class="portrait">
+            <img src="images/profile.jpg" alt="Portrait of Dr Funmilola Fagbola" width="463" height="600">
+            <figcaption>
+              <span class="dot" aria-hidden="true"></span>
+              Based in Kingston upon Hull, UK
+            </figcaption>
+          </figure>
         </div>
-        <figure class="portrait">
-          <img src="images/profile.jpg" alt="Portrait of Funmilola Ikeolu Fagbola" onerror="this.remove()">
-          <span class="initials" aria-hidden="true">FF</span>
-        </figure>
       </div>
-    </section>
 
-    <section id="news" class="wrap">
-      <p class="eyebrow">02 — News</p>
-      <h2>Recent updates.</h2>
-      <div id="news-list"></div>
-    </section>
+      <div class="wrap">
+        <div id="stats" class="stats-band"></div>
 
-    <section id="research" class="wrap">
-      <p class="eyebrow">03 — Research</p>
-      <h2>Research interests and directions.</h2>
-      <div id="interests" class="cards"></div>
-      <h3>Doctoral research</h3>
-      <div id="phd" class="card feature"></div>
-      <h3>Student research I supervise</h3>
-      <p class="muted">MSc projects at the University of Hull in AI for cybersecurity and digital forensics.</p>
-      <ul id="supervised" class="plain"></ul>
-    </section>
-
-    <section id="teaching" class="wrap">
-      <p class="eyebrow">04 — Teaching</p>
-      <h2>Teaching and supervision.</h2>
-      <div id="teaching-stats" class="stats"></div>
-      <div class="teach-grid">
-        <div>
-          <h3>Modules taught</h3>
-          <div id="modules"></div>
-          <h3>Teaching approach</h3>
-          <ul id="approach" class="plain"></ul>
+        <div class="block">
+          <div class="block-head"><h2>Research focus</h2><a href="#research" class="arrow">More on research</a></div>
+          <div id="home-interests" class="cards three"></div>
         </div>
-        <figure class="photo">
-          <img src="images/teaching.jpg" alt="Funmilola Fagbola teaching in a lecture room" onerror="this.closest('figure').remove()">
-        </figure>
+
+        <div class="block two-col">
+          <div>
+            <div class="block-head"><h2>Recent publications</h2><a href="#publications" class="arrow">All publications</a></div>
+            <div id="home-pubs" class="mini-list"></div>
+          </div>
+          <div>
+            <div class="block-head"><h2>Latest writing</h2><a href="#writing" class="arrow">All articles</a></div>
+            <div id="home-writing" class="mini-list"></div>
+          </div>
+        </div>
+
+        <div class="block">
+          <div class="block-head"><h2>News</h2></div>
+          <div id="news-list" class="news"></div>
+        </div>
       </div>
     </section>
 
-    <section id="experience" class="wrap">
-      <p class="eyebrow">05 — Experience and education</p>
-      <h2>Positions held.</h2>
-      <div id="experience-list"></div>
-      <h3>Education</h3>
-      <div id="education-list"></div>
-    </section>
-
-    <section id="publications" class="wrap">
-      <p class="eyebrow">06 — Publications</p>
-      <h2>Papers and articles.</h2>
-      <div class="toolbar">
-        <input id="search" type="search" placeholder="Search title, author, venue…" aria-label="Search publications">
-        <select id="venue" aria-label="Filter by type">
-          <option value="">All types</option>
-          <option value="journal">Journal</option>
-          <option value="conference">Conference</option>
-          <option value="preprint">Preprint</option>
-        </select>
+    <!-- RESEARCH -->
+    <section id="research" class="page" hidden>
+      <div class="wrap page-head">
+        <p class="kicker">Research</p>
+        <h1>Research interests and directions</h1>
+        <p class="lead">I study how AI systems can be attacked and defended, and how machine learning can make threat detection and digital forensic investigation faster and more reliable.</p>
       </div>
-      <p id="pub-count" class="muted" aria-live="polite"></p>
-      <div id="pub-list"></div>
-      <p id="pub-source" class="pub-note"></p>
-      <h3>Talks and posters</h3>
-      <div id="talks"></div>
-    </section>
-
-    <section id="writing" class="wrap">
-      <p class="eyebrow">07 — Writing</p>
-      <h2>Articles on Medium.</h2>
-      <p class="muted">Practical pieces on AI and LLM security, digital forensics and cybersecurity careers.</p>
-      <div id="writing-list"></div>
-      <p><a href="https://medium.com/@fi.fagbola" target="_blank" rel="noopener noreferrer">All articles on Medium →</a></p>
-    </section>
-
-    <section id="honours" class="wrap">
-      <p class="eyebrow">08 — Honours, awards and certifications</p>
-      <h2>Recognition.</h2>
-      <div id="awards"></div>
-      <h3>Professional certifications</h3>
-      <div id="certs"></div>
-      <h3>Memberships</h3>
-      <div id="memberships"></div>
-    </section>
-
-    <section id="skills" class="wrap">
-      <p class="eyebrow">09 — Skills</p>
-      <h2>Technical competencies.</h2>
-      <div id="skills-list" class="cards"></div>
-    </section>
-
-    <section id="outreach" class="wrap">
-      <p class="eyebrow">10 — Outreach and beyond work</p>
-      <h2>Community, mentoring and leisure.</h2>
-      <div id="outreach-list"></div>
-      <div id="leisure-wrap" hidden>
-        <h3>Outside work</h3>
-        <div id="leisure" class="tags"></div>
+      <div class="wrap">
+        <div id="interests" class="cards three"></div>
+        <div class="block">
+          <h2>Doctoral research</h2>
+          <div id="phd" class="feature"></div>
+        </div>
+        <div class="block">
+          <h2>Student research I have supervised</h2>
+          <p class="muted">MSc projects at the University of Hull on AI for cybersecurity and digital forensics.</p>
+          <ol id="supervised" class="numbered"></ol>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="wrap">
-      <p class="eyebrow">11 — Contact</p>
-      <h2>Get in touch.</h2>
-      <p>For research collaboration, teaching enquiries or speaking invitations, please email me.</p>
-      <div class="links" id="contact-links"></div>
+    <!-- TEACHING -->
+    <section id="teaching" class="page" hidden>
+      <div class="wrap page-head">
+        <p class="kicker">Teaching</p>
+        <h1>Teaching and supervision</h1>
+        <p class="lead">More than a decade of teaching cybersecurity, cloud, networking and AI, from Cisco academies in Nigeria to postgraduate programmes in the UK.</p>
+      </div>
+      <div class="wrap">
+        <div id="teaching-stats" class="stats-band"></div>
+        <div class="block">
+          <h2>Modules and courses</h2>
+          <div id="modules" class="cards two"></div>
+        </div>
+        <div class="block teach-grid">
+          <div>
+            <h2>Teaching approach</h2>
+            <ul id="approach" class="checks"></ul>
+          </div>
+          <figure class="photo" id="teaching-photo">
+            <img src="images/teaching.jpg" alt="Dr Fagbola teaching in a lecture room" onerror="this.closest('figure').remove()">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="page" hidden>
+      <div class="wrap page-head">
+        <p class="kicker">Experience</p>
+        <h1>Positions, education and skills</h1>
+      </div>
+      <div class="wrap">
+        <div class="block">
+          <h2>Positions held</h2>
+          <div id="experience-list" class="timeline"></div>
+        </div>
+        <div class="block">
+          <h2>Education</h2>
+          <div id="education-list" class="timeline"></div>
+        </div>
+        <div class="block">
+          <h2>Technical competencies</h2>
+          <div id="skills-list" class="cards three"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section id="publications" class="page" hidden>
+      <div class="wrap page-head">
+        <p class="kicker">Publications</p>
+        <h1>Papers and articles</h1>
+        <p class="lead">Full list also on <a href="https://scholar.google.com/citations?user=zjyUijgAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a> and <a href="https://orcid.org/0000-0003-1250-1382" target="_blank" rel="noopener noreferrer">ORCID</a>.</p>
+      </div>
+      <div class="wrap">
+        <div class="toolbar">
+          <input id="search" type="search" placeholder="Search by title, author, venue or year" aria-label="Search publications">
+          <select id="venue" aria-label="Filter by type">
+            <option value="">All types</option>
+            <option value="journal">Journal</option>
+            <option value="conference">Conference</option>
+            <option value="preprint">Preprint</option>
+          </select>
+        </div>
+        <p id="pub-count" class="muted" aria-live="polite"></p>
+        <div id="pub-list"></div>
+        <p id="pub-source" class="muted small"></p>
+        <div class="block">
+          <h2>Talks and posters</h2>
+          <div id="talks" class="timeline"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WRITING -->
+    <section id="writing" class="page" hidden>
+      <div class="wrap page-head">
+        <p class="kicker">Writing</p>
+        <h1>Articles on Medium</h1>
+        <p class="lead">Practical pieces on AI and LLM security, digital forensics walkthroughs and careers in cybersecurity.</p>
+      </div>
+      <div class="wrap">
+        <div id="writing-list" class="cards three"></div>
+        <p class="center"><a class="btn ghost" href="https://medium.com/@fi.fagbola" target="_blank" rel="noopener noreferrer">Read all articles on Medium</a></p>
+      </div>
+    </section>
+
+    <!-- RECOGNITION -->
+    <section id="recognition" class="page" hidden>
+      <div class="wrap page-head">
+        <p class="kicker">Recognition</p>
+        <h1>Honours, awards and certifications</h1>
+      </div>
+      <div class="wrap">
+        <div class="block">
+          <h2>Honours and awards</h2>
+          <div id="awards" class="cards three award-grid"></div>
+        </div>
+        <div class="block">
+          <h2>Professional certifications</h2>
+          <div id="certs" class="cert-list"></div>
+        </div>
+        <div class="block">
+          <h2>Memberships</h2>
+          <div id="memberships" class="cert-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUTREACH -->
+    <section id="outreach" class="page" hidden>
+      <div class="wrap page-head">
+        <p class="kicker">Outreach</p>
+        <h1>Community, mentoring and life beyond work</h1>
+        <p class="lead">Bringing more girls and young people into technology has been part of my work since my first teaching role.</p>
+      </div>
+      <div class="wrap">
+        <div id="outreach-list" class="timeline"></div>
+        <div id="leisure-wrap" class="block" hidden>
+          <h2>Outside work</h2>
+          <ul id="leisure" class="tags"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="page" hidden>
+      <div class="wrap page-head">
+        <p class="kicker">Contact</p>
+        <h1>Get in touch</h1>
+        <p class="lead">For research collaboration, teaching, supervision or speaking invitations, email is the best way to reach me.</p>
+      </div>
+      <div class="wrap">
+        <div class="contact-card">
+          <div>
+            <p class="muted small">Email</p>
+            <p><a href="mailto:fi.fagbola@gmail.com" class="big-link">fi.fagbola@gmail.com</a></p>
+            <p class="muted small">Location</p>
+            <p>Kingston upon Hull, United Kingdom</p>
+          </div>
+          <div>
+            <p class="muted small">Profiles</p>
+            <div class="links" id="contact-links"></div>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="wrap footer">
-    <span>© <span id="year"></span> Funmilola Ikeolu Fagbola</span>
-    <span class="muted">Content lives in <code>data.js</code>.</span>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year"></span> Funmilola Ikeolu Fagbola</span>
+      <span class="muted">AI security · Cybersecurity · Digital forensics</span>
+    </div>
   </footer>
 
   <script src="data.js"></script>
