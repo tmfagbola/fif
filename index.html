@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Funmilola I. Fagbola — AI, Cybersecurity and Digital Forensics</title>
+  <meta name="description" content="Funmilola Ikeolu Fagbola, PhD, FHEA. Lecturer in digital technologies. Research on AI security, digital forensics and IoT security.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply saved theme before paint to avoid a flash
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand">F. I. Fagbola</a>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#honours">Honours</a>
+        <a href="#outreach">Outreach</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">◐</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section id="about" class="hero wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Kingston upon Hull, United Kingdom · 01 — About</p>
+          <h1>Security for AI systems, and AI for security.</h1>
+          <p class="lead">
+            I am a lecturer in digital technologies at Global Banking School and a Fellow of the
+            Higher Education Academy (FHEA). I hold a Ph.D. in Computer Science from the University
+            of Pretoria, where I developed a forensic readiness model for networks with shadow IoT
+            devices. My work connects machine learning with cybersecurity, digital forensics and
+            the security of connected systems.
+          </p>
+          <ul class="tags">
+            <li>AI security</li><li>Digital forensics</li><li>Intrusion detection</li><li>IoT security</li>
+          </ul>
+          <div class="links" id="hero-links"></div>
+        </div>
+        <figure class="portrait">
+          <img src="images/profile.jpg" alt="Portrait of Funmilola Ikeolu Fagbola" onerror="this.remove()">
+          <span class="initials" aria-hidden="true">FF</span>
+        </figure>
+      </div>
+    </section>
+
+    <section id="news" class="wrap">
+      <p class="eyebrow">02 — News</p>
+      <h2>Recent updates.</h2>
+      <div id="news-list"></div>
+    </section>
+
+    <section id="research" class="wrap">
+      <p class="eyebrow">03 — Research</p>
+      <h2>Research interests and directions.</h2>
+      <div id="interests" class="cards"></div>
+      <h3>Doctoral research</h3>
+      <div id="phd" class="card feature"></div>
+      <h3>Student research I supervise</h3>
+      <p class="muted">MSc projects at the University of Hull in AI for cybersecurity and digital forensics.</p>
+      <ul id="supervised" class="plain"></ul>
+    </section>
+
+    <section id="teaching" class="wrap">
+      <p class="eyebrow">04 — Teaching</p>
+      <h2>Teaching and supervision.</h2>
+      <div id="teaching-stats" class="stats"></div>
+      <div class="teach-grid">
+        <div>
+          <h3>Modules taught</h3>
+          <div id="modules"></div>
+          <h3>Teaching approach</h3>
+          <ul id="approach" class="plain"></ul>
+        </div>
+        <figure class="photo">
+          <img src="images/teaching.jpg" alt="Funmilola Fagbola teaching in a lecture room" onerror="this.closest('figure').remove()">
+        </figure>
+      </div>
+    </section>
+
+    <section id="experience" class="wrap">
+      <p class="eyebrow">05 — Experience and education</p>
+      <h2>Positions held.</h2>
+      <div id="experience-list"></div>
+      <h3>Education</h3>
+      <div id="education-list"></div>
+    </section>
+
+    <section id="publications" class="wrap">
+      <p class="eyebrow">06 — Publications</p>
+      <h2>Papers and articles.</h2>
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Search title, author, venue…" aria-label="Search publications">
+        <select id="venue" aria-label="Filter by type">
+          <option value="">All types</option>
+          <option value="journal">Journal</option>
+          <option value="conference">Conference</option>
+          <option value="preprint">Preprint</option>
+        </select>
+      </div>
+      <p id="pub-count" class="muted" aria-live="polite"></p>
+      <div id="pub-list"></div>
+      <p id="pub-source" class="pub-note"></p>
+      <h3>Talks and posters</h3>
+      <div id="talks"></div>
+    </section>
+
+    <section id="honours" class="wrap">
+      <p class="eyebrow">07 — Honours, awards and certifications</p>
+      <h2>Recognition.</h2>
+      <div id="awards"></div>
+      <h3>Professional certifications</h3>
+      <div id="certs"></div>
+      <h3>Memberships</h3>
+      <div id="memberships"></div>
+    </section>
+
+    <section id="skills" class="wrap">
+      <p class="eyebrow">08 — Skills</p>
+      <h2>Technical competencies.</h2>
+      <div id="skills-list" class="cards"></div>
+    </section>
+
+    <section id="outreach" class="wrap">
+      <p class="eyebrow">09 — Outreach and beyond work</p>
+      <h2>Community, mentoring and leisure.</h2>
+      <div id="outreach-list"></div>
+      <div id="leisure-wrap" hidden>
+        <h3>Outside work</h3>
+        <div id="leisure" class="tags"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap">
+      <p class="eyebrow">10 — Contact</p>
+      <h2>Get in touch.</h2>
+      <p>For research collaboration, teaching enquiries or speaking invitations, please email me.</p>
+      <div class="links" id="contact-links"></div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© <span id="year"></span> Funmilola Ikeolu Fagbola</span>
+    <span class="muted">Content lives in <code>data.js</code>.</span>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="publications.generated.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
