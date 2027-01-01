@@ -49,7 +49,9 @@
       var row = h("div", "entry");
       row.appendChild(h("div", "entry-date", e.date));
       var body = h("div");
-      body.appendChild(h("div", "entry-title", e.title));
+      var t = h("div", "entry-title");
+      if (e.href) t.appendChild(link(e.title, e.href)); else t.textContent = e.title;
+      body.appendChild(t);
       if (e.org) body.appendChild(h("div", "entry-org", e.org));
       if (e.points) {
         var ul = h("ul");
@@ -69,6 +71,7 @@
     });
   }
   entries("news-list", data.news);
+  entries("writing-list", data.writing);
   entries("modules", data.modules);
   entries("outreach-list", data.outreach);
   entries("experience-list", data.experience);

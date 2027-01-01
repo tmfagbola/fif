@@ -8,6 +8,7 @@ window.SITE = {
     { label: "Google Scholar", href: "https://scholar.google.com/citations?user=zjyUijgAAAAJ&hl=en" },
     { label: "ORCID", href: "https://orcid.org/0000-0003-1250-1382" },
     { label: "GitHub", href: "https://github.com/funmilola09" },
+    { label: "Medium", href: "https://medium.com/@fi.fagbola" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/dr-funmilola-fagbola-462481172/" }
     // Add { label: "CV (PDF)", href: "cv.pdf" } once you place the file next to index.html
   ],
@@ -217,6 +218,19 @@ window.SITE = {
       points: ["Ran a computer assemblage, Scratch programming and graphics competition at the Nigerian Navy Secondary School, Iresa-Apa."] },
     { date: "2014 – 2019", title: "Member, Curriculum Development Committee", org: "Unites Cisco Network Academy, Lagos", points: [] },
     { date: "2019 –", title: "Alumna, L'Oréal-UNESCO For Women in Science, and Google Women Techmakers Fellow", org: "", points: [] }
+  ],
+
+  writing: [
+    { date: "Jul 2026", title: "Client-Server Basics", org: "TryHackMe walkthrough", href: "https://medium.com/@fi.fagbola/client-server-basics-1887d89c5f34" },
+    { date: "Jul 2026", title: "GPT Is Now Available in Excel and Google Sheets (Yes, Even on the Free Plan!)", org: "Spreadsheets and AI", href: "https://medium.com/@fi.fagbola/gpt-is-now-available-in-excel-and-google-sheets-yes-even-on-the-free-plan-3103bf9bdbb6" },
+    { date: "Jul 2026", title: "Lockdown", org: "TryHackMe walkthrough · AI security", href: "https://medium.com/@fi.fagbola/lockdown-12d0764261bb" },
+    { date: "Jun 2026", title: "M365 Copilot Information Disclosure Vulnerability", org: "LLM security", href: "https://medium.com/@fi.fagbola/m365-copilot-information-disclosure-vulnerability-4449bc3ebe93" },
+    { date: "Jun 2026", title: "Defending the Frontier: A Guide to Securing LLM-based Applications", org: "LLM security · DevSecOps", href: "https://medium.com/@fi.fagbola/defending-the-frontier-a-guide-to-securing-llm-based-applications-2577446bf202" },
+    { date: "May 2026", title: "TryHackMe walkthrough: Dead End (memory dump forensics)", org: "Digital forensics", href: "https://medium.com/@fi.fagbola/an-in-depth-analysis-of-specific-endpoints-is-reserved-for-those-youre-certain-to-have-been-43d006f9aad7" },
+    { date: "May 2026", title: "After a Data Breach Incident: What Users Need to Know", org: "Data breach", href: "https://medium.com/@fi.fagbola/after-a-data-breach-incident-what-users-need-to-know-036c55ecb432" },
+    { date: "May 2026", title: "A Practical Defense-in-Depth Strategy for AI Systems", org: "AI security", href: "https://medium.com/@fi.fagbola/a-practical-defense-in-depth-strategy-for-ai-systems-e37a93b5552c" },
+    { date: "May 2026", title: "LLM Security: Understanding the Hidden Risks Behind AI's Power", org: "AI security", href: "https://medium.com/@fi.fagbola/llm-security-understanding-the-hidden-risks-behind-ais-power-2abfc4a5601d" },
+    { date: "Apr 2026", title: "A Cybersecurity Degree Is Not Enough: Here's What Actually Gets You Hired", org: "Careers in cybersecurity", href: "https://medium.com/@fi.fagbola/a-cybersecurity-degree-is-not-enough-heres-what-actually-gets-you-hired-6467a89cdb5a" }
   ],
 
   // Hobbies and interests shown under "Outside work". The section stays hidden while this is empty.
