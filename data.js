@@ -15,15 +15,23 @@ window.SITE = {
   ],
 
   interests: [
-    { title: "Security of AI, LLM and agentic systems", text: "How LLMs, autonomous agents and their supporting infrastructure can be attacked and defended: prompt injection and jailbreaks, RAG data poisoning, AI supply chain risk and threat modelling for agentic AI." },
-    { title: "AI forensics and incident response", text: "Monitoring and investigating AI systems, including the digital evidence generated through interactions with LLMs and agents." },
-    { title: "ML and deep learning for intrusion detection and digital forensics", text: "Intelligent models for cyber threat detection, response and post-incident analysis." },
-    { title: "Security of wireless sensor, IoT and social networks", text: "Secure communication, data integrity and privacy-preserving mechanisms in connected environments, building on my Ph.D. work on shadow IoT devices." }
+    { title: "Securing LLMs against adversarial attacks", text: "Defences against prompt injection, adversarial prompting and jailbreaking, so that AI systems stay secure and trustworthy under attack." },
+    { title: "Poisoned data and machine unlearning", text: "Using machine unlearning to remove the impact of poisoned or harmful training data while keeping model performance and alignment." },
+    { title: "Agentic AI security and AI forensics", text: "Threat modelling, monitoring and investigation of autonomous agents and their infrastructure, including the digital evidence their interactions leave behind." },
+    { title: "Digital forensics, incident response and IoT security", text: "Machine learning for intrusion detection and post-incident analysis, building on my Ph.D. forensic readiness model for networks with shadow IoT devices." }
   ],
 
   experience: [
     { date: "Sep 2026 – present", title: "Lecturer in Computer Science (Cybersecurity)",
-      org: "University of Hull, Kingston upon Hull · Full-time, hybrid", points: [] },
+      org: "Department of Computer Science, University of Hull · Full-time, hybrid",
+      points: [
+        "Research: lead original research in AI, LLM and systems security aimed at peer-reviewed, top-tier cybersecurity venues and the UK Research Excellence Framework (REF).",
+        "Funding: prepare competitive grant applications to UKRI (including EPSRC), industry partners and government bodies.",
+        "Supervision: recruit, mentor and supervise PhD students and postdoctoral researchers, and guide BSc and MSc dissertations and practical security projects.",
+        "Impact: work with industry, policymakers and wider audiences to turn research into practical security solutions.",
+        "Teaching: design and deliver lectures, seminars and hands-on labs on BSc and MSc programmes; set and mark coursework and exams; act as an Academic Personal Tutor.",
+        "Leadership: take on departmental roles such as Module Leader, help keep programmes aligned with NCSC and BCS accreditation, and contribute to committees, open days and interdisciplinary research groups."
+      ] },
     { date: "Jun 2023 – present", title: "Lecturer",
       org: "Global Banking School, Leeds · Contract",
       points: [
@@ -210,7 +218,12 @@ window.SITE = {
   ],
 
   modules: [
-    { date: "2026 – present", title: "University of Hull", org: "Lecturer in Computer Science (Cybersecurity)", points: [] },
+    { date: "2026 – present", title: "University of Hull, Department of Computer Science", org: "Lecturer in Computer Science (Cybersecurity) · BSc and MSc programmes",
+      points: [
+        "Lectures, seminars and practical labs across core and emerging topics such as network security, ethical hacking, systems security, digital forensics, cryptography and AI security.",
+        "Coursework and exam assessment with timely feedback, and Academic Personal Tutor support.",
+        "Supervision of BSc and MSc dissertations and practical security projects."
+      ] },
     { date: "2025 – 2026", title: "University of Hull, DAIM centre", org: "Understanding AI (module leader) · MSc Artificial Intelligence and Data Science",
       points: ["Postgraduate teaching in AI, cybersecurity, digital forensics and data science."] },
     { date: "2023 – present", title: "Global Banking School, Leeds", org: "Level 4 and 5: cloud security · applied cryptography · networking · big data visualisation · web development · AWS",
