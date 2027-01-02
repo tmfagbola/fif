@@ -29,7 +29,7 @@ window.SITE = {
         "Funding: prepare competitive grant applications to UKRI (including EPSRC), industry partners and government bodies.",
         "Supervision: recruit, mentor and supervise PhD students and postdoctoral researchers, and guide BSc and MSc dissertations and practical security projects.",
         "Impact: work with industry, policymakers and wider audiences to turn research into practical security solutions.",
-        "Teaching: design and deliver lectures, seminars and hands-on labs on BSc and MSc programmes; set and mark coursework and exams; act as an Academic Personal Tutor.",
+        "Teaching: design and deliver Trustworthy Computing and Cloud Computing and Security, with lectures, seminars and hands-on labs; set and mark coursework and exams; act as an Academic Personal Tutor.",
         "Leadership: take on departmental roles such as Module Leader, help keep programmes aligned with NCSC and BCS accreditation, and contribute to committees, open days and interdisciplinary research groups."
       ] },
     { date: "Jun 2023 – present", title: "Lecturer",
@@ -218,9 +218,10 @@ window.SITE = {
   ],
 
   modules: [
-    { date: "2026 – present", title: "University of Hull, Department of Computer Science", org: "Lecturer in Computer Science (Cybersecurity) · BSc and MSc programmes",
+    { date: "2026 – present", title: "University of Hull, Department of Computer Science", org: "Lecturer in Computer Science (Cybersecurity) · Trustworthy Computing · Cloud Computing and Security",
       points: [
-        "Lectures, seminars and practical labs across core and emerging topics such as network security, ethical hacking, systems security, digital forensics, cryptography and AI security.",
+        "Modules: Trustworthy Computing; Cloud Computing and Security.",
+        "Lectures, seminars and hands-on practical labs on BSc and MSc programmes.",
         "Coursework and exam assessment with timely feedback, and Academic Personal Tutor support.",
         "Supervision of BSc and MSc dissertations and practical security projects."
       ] },
