@@ -250,3 +250,13 @@ a:hover .arrow::after, a.arrow:hover::after { transform: translate(3px, -1px) ro
 .hero-tags { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .hero-tags li { font-size: .82rem; font-weight: 500; color: #ccfbf1; background: rgba(45,212,191,.12); border: 1px solid rgba(45,212,191,.25); padding: 4px 12px; border-radius: 999px; }
 .research-about { align-items: start; }
+
+/* Compact profile link buttons */
+.btn.btn-sm { gap: 5px; padding: 6px 9px; font-size: .78rem; font-weight: 500; border-radius: 8px; line-height: 1.3; white-space: nowrap; }
+.btn.btn-sm svg { flex: none; opacity: .85; }
+.links.compact, #hero-links { gap: 7px; }
+@media (min-width: 821px) {
+  .hero-grid { grid-template-columns: 1.6fr 1fr; gap: 48px; }
+}
+@media (min-width: 1180px) { #hero-links { flex-wrap: nowrap; } }
+.kicker .pronouns { font-size: .72rem; letter-spacing: .02em; text-transform: none; margin-left: 6px; padding: 2px 9px; color: var(--ink-muted); }

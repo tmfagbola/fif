@@ -4,13 +4,13 @@ window.SITE = {
   me: ["F. I. Fagbola", "Funmilola I. Egbetola", "I. F. Egbetola", "Fagbola, F.I."],
 
   links: [
-    { label: "Email", href: "mailto:fi.fagbola@gmail.com", primary: true },
-    { label: "Google Scholar", href: "https://scholar.google.com/citations?user=zjyUijgAAAAJ&hl=en" },
-    { label: "ORCID", href: "https://orcid.org/0000-0003-1250-1382" },
-    { label: "GitHub", href: "https://github.com/funmilola09" },
-    { label: "Medium", href: "https://medium.com/@fi.fagbola" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/dr-funmilola-fagbola-462481172/" },
-    { label: "TryHackMe", href: "https://tryhackme.com/p/Funmilola09" }
+    { label: "Email", icon: "mail", href: "mailto:fi.fagbola@gmail.com", primary: true },
+    { label: "Google Scholar", icon: "scholar", href: "https://scholar.google.com/citations?user=zjyUijgAAAAJ&hl=en" },
+    { label: "ORCID", icon: "orcid", href: "https://orcid.org/0000-0003-1250-1382" },
+    { label: "GitHub", icon: "github", href: "https://github.com/funmilola09" },
+    { label: "Medium", icon: "medium", href: "https://medium.com/@fi.fagbola" },
+    { label: "LinkedIn", icon: "linkedin", href: "https://www.linkedin.com/in/dr-funmilola-fagbola-462481172/" },
+    { label: "TryHackMe", icon: "thm", href: "https://tryhackme.com/p/Funmilola09" }
     // Add { label: "CV (PDF)", href: "cv.pdf" } once you place the file next to index.html
   ],
 

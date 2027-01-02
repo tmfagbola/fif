@@ -65,9 +65,36 @@
   function isMe(a) { return data.me.indexOf(a) !== -1; }
 
   // ---------- home ----------
+  // Small stroke icons for the profile link buttons
+  var LINK_ICONS = {
+    mail: "M3 6h18v12H3z M3 7l9 6 9-6",
+    scholar: "M2 9l10-5 10 5-10 5z M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5",
+    orcid: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M9 10v7 M9 7v.01 M13 10v7h1.5a3.5 3.5 0 0 0 0-7z",
+    github: "M9 19c-4 1.5-4-2-6-2.5 M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21",
+    medium: "M7 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z M16 7.5c1.4 0 2.5 2 2.5 4.5s-1.1 4.5-2.5 4.5-2.5-2-2.5-4.5 1.1-4.5 2.5-4.5z M21.5 8v8",
+    linkedin: "M4 4h16v16H4z M8 10v6 M8 7.5v.01 M12 16v-6 M12 13a2.5 2.5 0 0 1 5 0v3",
+    thm: "M4 5h16v14H4z M7 10l3 2-3 2 M12 15h5"
+  };
+  function iconLink(l) {
+    var a = link("", l.href, l.primary ? "btn btn-sm" : "btn btn-sm ghost");
+    if (LINK_ICONS[l.icon]) {
+      var ns = "http://www.w3.org/2000/svg";
+      var s = document.createElementNS(ns, "svg");
+      s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("width", "14"); s.setAttribute("height", "14");
+      s.setAttribute("aria-hidden", "true");
+      var p = document.createElementNS(ns, "path");
+      p.setAttribute("d", LINK_ICONS[l.icon]);
+      p.setAttribute("fill", "none"); p.setAttribute("stroke", "currentColor");
+      p.setAttribute("stroke-width", "2"); p.setAttribute("stroke-linecap", "round"); p.setAttribute("stroke-linejoin", "round");
+      s.appendChild(p);
+      a.appendChild(s);
+    }
+    a.appendChild(document.createTextNode(l.label));
+    return a;
+  }
   data.links.forEach(function (l) {
-    el("hero-links").appendChild(link(l.label, l.href, l.primary ? "btn" : "btn ghost"));
-    el("contact-links").appendChild(link(l.label, l.href, l.primary ? "btn" : "btn ghost"));
+    el("hero-links").appendChild(iconLink(l));
+    el("contact-links").appendChild(iconLink(l));
   });
 
   var firstTeachingYear = 2011;
