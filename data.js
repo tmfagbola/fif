@@ -1,4 +1,4 @@
-// All site content lives here. Source: Funmilola I. Fagbola's CV.
+// All site content lives here. Sources: Funmilola I. Fagbola's CV and LinkedIn profile.
 window.SITE = {
   // Author names that get bolded in publication lists (her name appears in several forms)
   me: ["F. I. Fagbola", "Funmilola I. Egbetola", "I. F. Egbetola", "Fagbola, F.I."],
@@ -9,52 +9,62 @@ window.SITE = {
     { label: "ORCID", href: "https://orcid.org/0000-0003-1250-1382" },
     { label: "GitHub", href: "https://github.com/funmilola09" },
     { label: "Medium", href: "https://medium.com/@fi.fagbola" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/dr-funmilola-fagbola-462481172/" }
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/dr-funmilola-fagbola-462481172/" },
+    { label: "TryHackMe", href: "https://tryhackme.com/p/Funmilola09" }
     // Add { label: "CV (PDF)", href: "cv.pdf" } once you place the file next to index.html
   ],
 
   interests: [
-    { title: "Security for AI systems", text: "Using AI-driven techniques to identify vulnerabilities in AI systems and designing mitigation strategies." },
-    { title: "ML and deep learning for intrusion detection and forensics", text: "Intelligent models for cyber threat detection, response and post-incident analysis." },
-    { title: "Security of wireless sensor, IoT and social networks", text: "Secure communication, data integrity and privacy-preserving mechanisms in connected environments." }
+    { title: "Security of AI, LLM and agentic systems", text: "How LLMs, autonomous agents and their supporting infrastructure can be attacked and defended: prompt injection and jailbreaks, RAG data poisoning, AI supply chain risk and threat modelling for agentic AI." },
+    { title: "AI forensics and incident response", text: "Monitoring and investigating AI systems, including the digital evidence generated through interactions with LLMs and agents." },
+    { title: "ML and deep learning for intrusion detection and digital forensics", text: "Intelligent models for cyber threat detection, response and post-incident analysis." },
+    { title: "Security of wireless sensor, IoT and social networks", text: "Secure communication, data integrity and privacy-preserving mechanisms in connected environments, building on my Ph.D. work on shadow IoT devices." }
   ],
 
   experience: [
-    { date: "Jun 2025 – May 2026", title: "Teaching Fellow, Centre of Excellence in Data Science, AI and Modelling (DAIM)",
-      org: "University of Hull, United Kingdom",
+    { date: "Sep 2026 – present", title: "Lecturer in Computer Science (Cybersecurity)",
+      org: "University of Hull, Kingston upon Hull · Full-time, hybrid", points: [] },
+    { date: "Jun 2023 – present", title: "Lecturer",
+      org: "Global Banking School, Leeds · Contract",
       points: [
-        "Taught AI, cybersecurity and data science on the MSc in Artificial Intelligence and Data Science, with an 85% pass rate.",
-        "Module leader for Understanding AI; led the teaching team and reached a 92% student satisfaction rate (MEQ).",
-        "Supervised MSc research in AI for cybersecurity and digital forensics; 95% of projects finished within the 12-week window."
+        "Deliver and manage Level 4 and 5 undergraduate modules in cloud security, applied cryptography, networking, big data visualisation, web development and AWS.",
+        "Build industry-aligned materials and practical labs with AWS (IAM, KMS, EC2, S3, CloudWatch), Python and Tableau, so students get hands-on experience of real infrastructure and security controls.",
+        "Lead module planning, delivery, assessment and curriculum improvement, and provide academic mentoring that supports engagement, retention and progression."
+      ] },
+    { date: "Jun 2025 – Jun 2026", title: "Teaching Fellow, Centre of Excellence in Data Science, AI and Modelling (DAIM)",
+      org: "University of Hull · Full-time, hybrid",
+      points: [
+        "Designed and delivered postgraduate teaching in artificial intelligence, cybersecurity, digital forensics and data science.",
+        "Led the Understanding AI module, setting the teaching procedures, assessment standards and learning resources used across the teaching team.",
+        "Delivered modules with an 85% overall pass rate and 92% student satisfaction.",
+        "Supervised MSc research projects, with 95% completed within the 12-week project cycle.",
+        "Raised student engagement to 92% through improved digital resources on the virtual learning environment.",
+        "Used student feedback, performance data and mid-module reviews to refine delivery, materials and assessment."
       ],
       more: [
-        "Supervised projects: LLM violation of privacy and policies (RETURN, ULMR and NPO unlearning).",
-        "Supervised projects: explainable generative AI for automated financial fraud forensics.",
-        "Supervised projects: shadow AI in HR recruitment, detecting bias and governance risks with machine learning.",
-        "Supervised projects: a multimodal-agent chatbot for crime reporting.",
-        "Supervised projects: interpretable deep learning for cryptographic algorithm identification."
-      ] },
-    { date: "Jun 2023 – present", title: "Lecturer, Digital Technologies (Pearson), hourly paid",
-      org: "Global Banking School, United Kingdom",
-      points: [
-        "Teach security, applied security in the cloud, applied cryptography in the cloud, networking and networking in the cloud.",
-        "Plan, deliver and assess modules, lead units, act as personal tutor and take part in peer observation."
+        "LLM privacy and policy violations, evaluated with RETURN, ULMR and NPO machine unlearning techniques.",
+        "Explainable generative AI for automated financial fraud forensics.",
+        "Shadow AI in HR recruitment: detecting bias and governance risks with machine learning.",
+        "A multimodal-agent chatbot for crime reporting.",
+        "Interpretable deep learning for cryptographic algorithm identification."
       ] },
     { date: "May 2023 – present", title: "Lead Instructor, Web Design and Development (voluntary)",
       org: "Young Star Coders, United Kingdom",
       points: ["Teach HTML, CSS and databases to young learners and develop course materials."] },
-    { date: "Jul 2020 – Dec 2022", title: "Assistant Lecturer, Software Engineering",
-      org: "University of Pretoria, South Africa",
+    { date: "Jul 2020 – Dec 2022", title: "Assistant Lecturer and Mentor, Software Engineering Projects",
+      org: "University of Pretoria, South Africa · Full-time, hybrid",
       points: [
-        "Supervised student projects, including 30 Level 6 Software Engineering projects, and marked assessments with personal feedback.",
-        "Collaborated on programme development and curriculum changes."
+        "Mentored about 150 final-year students in 30 teams of five through the full software development lifecycle, from requirements to deployment and user acceptance testing, using Agile methods.",
+        "Built version control, CI/CD, software testing and collaborative workflows into project work to prepare students for industry.",
+        "Gave personal feedback and learning support, and streamlined assessment and grade management with Excel and Tableau reporting."
       ] },
-    { date: "Aug 2014 – Dec 2019", title: "Cisco Programmes Instructor",
-      org: "Unites Cisco Network Academy, Nigeria",
+    { date: "Sep 2014 – Oct 2019", title: "IT Instructor",
+      org: "UNITeS Cisco Networking Academy, Lagos, Nigeria",
       points: [
-        "Taught IT Essentials and related courses, led the instructor team and moderated curriculum updates.",
-        "Started a branch academy that grew 85% in two years.",
-        "Organised the annual Girls in ICT Day and led a team of 15 running IT career seminars for girls and women."
+        "Taught BYoD, Microsoft Office, Scratch programming and IT Essentials, with lab support and personal tutoring for learners of all abilities.",
+        "Launched a new academy branch that grew 85% in two years, and mentored a struggling academy to 50% growth.",
+        "Led a 15-member team delivering ICT skills and career seminars for girls and women across Nigeria.",
+        "Served on the Curriculum Development Committee and led the instructor team."
       ] },
     { date: "Jul 2012 – Apr 2014", title: "CCNA Trainer",
       org: "Prudence Computers & Professional Certification Training Provider, Nigeria",
@@ -132,36 +142,45 @@ window.SITE = {
   ],
 
   certs: [
-    { date: "Jul 2026", title: "TryHackMe AI Security Path" },
-    { date: "Jun 2026", title: "Certified LLM Security Professional (CLLMSP)" },
-    { date: "Apr 2026", title: "ISC2 Certified in Cybersecurity (CC)" },
-    { date: "Feb 2026", title: "AdvanceHE Fellow (FHEA)" },
-    { date: "Mar 2025", title: "ISO/IEC 27001:2022 Information Security Management Systems (ISMS) Foundation" },
-    { date: "Mar 2023", title: "Cyber Security Industrial Training; Data and SQL; IBM Skill Build: Data Fundamentals" },
-    { date: "Aug 2020", title: "CCNAv7: Enterprise Networking, Security and Automation; CCNA Security" },
-    { date: "2018 – 2019", title: "IT Essentials; CCNA Cybersecurity Operations; Cisco Cybersecurity Essentials; Introduction to Cybersecurity; Introduction to IoT" },
-    { date: "Feb 2013", title: "Cisco Certified Network Associate (CCNA)" }
+    { date: "Jul 2026", title: "AI Security Certificate · TryHackMe (valid to Jul 2029)" },
+    { date: "Jun 2026", title: "Certified LLM Security Professional (CLLMSP) · Red Team Leaders" },
+    { date: "May 2026", title: "Certified in Cybersecurity (CC) · ISC2 (valid to May 2029)" },
+    { date: "Feb 2026", title: "Fellow of the Higher Education Academy (FHEA) · Advance HE" },
+    { date: "Mar 2025", title: "ISO/IEC 27001:2022 Information Security Management System (ISMS) Foundation · LinkedIn" },
+    { date: "Mar 2023", title: "Cyber Security Industrial Training · Brainnest" },
+    { date: "Mar 2023", title: "Data and SQL · Code First Girls" },
+    { date: "Mar 2023", title: "Data Fundamentals · IBM" },
+    { date: "Aug 2020", title: "CCNA: Enterprise Networking, Security and Automation · Cisco" },
+    { date: "Aug 2020", title: "CCNA Security · Cisco" },
+    { date: "Nov 2019", title: "CCNA Cybersecurity Operations · Cisco" },
+    { date: "Oct 2018", title: "IT Essentials · Cisco Networking Academy" },
+    { date: "Aug 2018", title: "Cybersecurity Essentials · Cisco Networking Academy" },
+    { date: "Jun 2018", title: "Introduction to Cybersecurity · Cisco Networking Academy" },
+    { date: "May 2018", title: "Introduction to IoT · Cisco Networking Academy" },
+    { date: "Feb 2013", title: "Cisco Certified Network Associate (CCNA) · Cisco (2013–2016)" }
   ],
 
   memberships: [
     { date: "2019", title: "For Women in Science Alumnae" },
-    { date: "2019", title: "Google Women Techmakers Fellow" },
+    { date: "2019 – present", title: "Google Women Techmakers Scholar (EMEA) and Fellow" },
     { date: "2017", title: "National Information Women in Information Technology" }
   ],
 
   skills: [
-    { title: "Programming and development", text: "C, C++, Python, HTML, MySQL." },
     { title: "Data science and AI", text: "Machine learning and deep learning, anomaly detection, prompt engineering, IBM Watson Studio, Tableau." },
-    { title: "Cybersecurity and networking", text: "Vulnerability assessment, threat detection, SIEM and log analysis, incident response, web application security testing, LAN and WAN design, CTF." },
-    { title: "Digital forensics", text: "Acquisition, analysis, file carving and recovery, report writing." },
-    { title: "Cloud and systems", text: "AWS (IAM, KMS, CloudTrail, CloudWatch, S3 encryption), VMware, Windows and Linux administration." },
+    { title: "AI and LLM security", text: "Prompt injection and jailbreak testing, AI and agentic threat modelling, RAG security and data poisoning, AI supply chain security." },
+    { title: "Security operations and networking", text: "Alert triage, SIEM investigation with Splunk, log analysis, incident response, threat hunting, EDR, network traffic analysis, web application security, LAN and WAN design." },
+    { title: "Digital forensics", text: "Evidence acquisition, disk and file system analysis (NTFS, FAT32, EXT), file carving and recovery, AI forensics, report writing." },
+    { title: "Programming, cloud and systems", text: "C, C++, Python, HTML and MySQL. AWS (IAM, KMS, EC2, S3, CloudTrail, CloudWatch), VMware, and Windows and Linux administration." },
     { title: "Teaching and leadership", text: "Module leadership, curriculum development, supervision of MSc and undergraduate projects, classes of 100+ students." }
   ],
 
   news: [
-    { date: "Jul 2026", title: "Completed the TryHackMe AI Security Path." },
+    { date: "Jan 2027", title: "Finished 2026 in the top 5% globally on TryHackMe: 100 rooms, Gold league and 12 badges." },
+    { date: "Sep 2026", title: "Started as Lecturer in Computer Science (Cybersecurity) at the University of Hull." },
+    { date: "Jul 2026", title: "Earned the TryHackMe AI Security Certificate." },
     { date: "Jun 2026", title: "Earned the Certified LLM Security Professional (CLLMSP) certification." },
-    { date: "Apr 2026", title: "Earned the ISC2 Certified in Cybersecurity (CC) certification." },
+    { date: "May 2026", title: "Earned the ISC2 Certified in Cybersecurity (CC) certification." },
     { date: "Mar 2026", title: "Paper on cybercrime in Nigeria published in Engineering Headway, vol. 37." },
     { date: "Feb 2026", title: "Became a Fellow of the Higher Education Academy (FHEA)." },
     { date: "Jun 2025", title: "Joined the University of Hull as Teaching Fellow in the DAIM centre." }
@@ -184,22 +203,25 @@ window.SITE = {
     { value: "85%", label: "pass rate, MSc AI and Data Science (Hull)" },
     { value: "92%", label: "student satisfaction, module evaluation (Hull)" },
     { value: "95%", label: "of MSc projects finished within 12 weeks" },
+    { value: "92%", label: "student engagement with online resources (Hull)" },
     { value: "15", label: "MSc projects supervised (Hull)" },
-    { value: "30", label: "Level 6 software engineering projects (Pretoria)" },
+    { value: "150", label: "final-year students mentored in 30 teams (Pretoria)" },
     { value: "100+", label: "students in the largest cohorts taught" }
   ],
 
   modules: [
-    { date: "2023 – present", title: "Global Banking School (Pearson programmes)", org: "Security · Applied security in the cloud · Applied cryptography in the cloud · Networking · Networking in the cloud",
+    { date: "2026 – present", title: "University of Hull", org: "Lecturer in Computer Science (Cybersecurity)", points: [] },
+    { date: "2025 – 2026", title: "University of Hull, DAIM centre", org: "Understanding AI (module leader) · MSc Artificial Intelligence and Data Science",
+      points: ["Postgraduate teaching in AI, cybersecurity, digital forensics and data science."] },
+    { date: "2023 – present", title: "Global Banking School, Leeds", org: "Level 4 and 5: cloud security · applied cryptography · networking · big data visualisation · web development · AWS",
       points: [
         "Cloud security: shared responsibility model, IAM, security groups, encrypting data at rest with AWS KMS.",
         "Cryptography: securing network connections, PKI, symmetric, asymmetric and hybrid cryptosystems.",
         "Networking: VPC and subnetting, remote access, firewalls and DMZ, AWS core infrastructure."
       ] },
-    { date: "2025 – 2026", title: "University of Hull", org: "Understanding AI (module leader) · MSc Artificial Intelligence and Data Science",
-      points: ["Advanced topics in AI, cybersecurity and data science."] },
-    { date: "2020 – 2022", title: "University of Pretoria", org: "Software Engineering", points: [] },
-    { date: "2012 – 2019", title: "Cisco Networking Academy and CCNA training, Nigeria", org: "IT Essentials · CCNA routing, switching and security", points: [] }
+    { date: "2020 – 2022", title: "University of Pretoria", org: "Final-year software engineering projects",
+      points: ["Agile delivery, version control, CI/CD and software testing for 30 student teams."] },
+    { date: "2012 – 2019", title: "Cisco Networking Academy and CCNA training, Nigeria", org: "IT Essentials · BYoD · Scratch programming · CCNA routing, switching and security", points: [] }
   ],
 
   approach: [
@@ -232,6 +254,26 @@ window.SITE = {
     { date: "May 2026", title: "LLM Security: Understanding the Hidden Risks Behind AI's Power", org: "AI security", href: "https://medium.com/@fi.fagbola/llm-security-understanding-the-hidden-risks-behind-ais-power-2abfc4a5601d" },
     { date: "Apr 2026", title: "A Cybersecurity Degree Is Not Enough: Here's What Actually Gets You Hired", org: "Careers in cybersecurity", href: "https://medium.com/@fi.fagbola/a-cybersecurity-degree-is-not-enough-heres-what-actually-gets-you-hired-6467a89cdb5a" }
   ],
+
+  // Hands-on cybersecurity practice (shown on the Experience page)
+  practice: {
+    title: "TryHackMe 2026",
+    profile: "https://tryhackme.com/p/Funmilola09",
+    stats: [
+      { value: "Top 5%", label: "global ranking" },
+      { value: "100", label: "rooms completed" },
+      { value: "1,898", label: "training events" },
+      { value: "Gold", label: "highest league" },
+      { value: "12", label: "badges" }
+    ],
+    areas: [
+      { title: "AI security and agentic AI · 30 rooms", text: "Prompt injection, jailbreaking, prompt defence, AI and agentic threat modelling, RAG security, AI system reconnaissance, securing AI systems and AI forensics." },
+      { title: "Security operations", text: "SOC L1 alert triage and reporting, Splunk, introduction to EDR, log analysis, incident response, threat hunting and network traffic analysis." },
+      { title: "Digital forensics", text: "NTFS, FAT32 and EXT analysis, evidence acquisition, mobile acquisition and file carving." },
+      { title: "Windows and Linux security · 20 rooms each", text: "Windows and Linux command line, PowerShell and scenario rooms such as Warzone 1, Stolen Mount and Infinity Shell." },
+      { title: "Offensive, application and cloud security", text: "Web application security, reconnaissance and enumeration, privilege escalation and cloud security fundamentals." }
+    ]
+  },
 
   // Hobbies and interests shown under "Outside work". The section stays hidden while this is empty.
   // Example: ["Reading", "Cooking", "Travel"]

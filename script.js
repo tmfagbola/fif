@@ -76,7 +76,7 @@
     { value: String(allPubs.length), label: "publications" },
     { value: String(data.writing.length) + "+", label: "articles on Medium" },
     { value: String(data.awards.length), label: "honours, awards and grants" },
-    { value: "16", label: "professional certifications" }
+    { value: String(data.certs.length), label: "certifications and fellowships" }
   ];
   function statBand(id, items) {
     items.forEach(function (s) {
@@ -89,7 +89,7 @@
   statBand("stats", stats);
   statBand("teaching-stats", data.teachingStats);
 
-  var iconNames = ["shield", "search", "network"];
+  var iconNames = ["shield", "search", "search", "network"];
   function interestCards(id) {
     data.interests.forEach(function (i, n) {
       var c = h("div", "card");
@@ -114,7 +114,7 @@
     a.appendChild(h("div", "m", w.org + " · " + w.date));
     el("home-writing").appendChild(a);
   });
-  data.news.forEach(function (n) {
+  data.news.slice(0, 6).forEach(function (n) {
     var d = h("div");
     d.appendChild(h("b", null, n.date));
     d.appendChild(h("span", null, n.title));
@@ -146,6 +146,19 @@
   timeline("education-list", data.education);
   timeline("talks", data.talks);
   timeline("outreach-list", data.outreach);
+
+  // ---------- hands-on practice ----------
+  if (data.practice) {
+    el("practice-title").textContent = data.practice.title;
+    el("practice-link").href = data.practice.profile;
+    statBand("practice-stats", data.practice.stats);
+    data.practice.areas.forEach(function (a) {
+      var c = h("div", "card");
+      c.appendChild(h("h3", null, a.title));
+      c.appendChild(h("p", null, a.text));
+      el("practice-areas").appendChild(c);
+    });
+  }
 
   // ---------- research ----------
   el("phd").appendChild(h("h3", null, data.phd.title));
